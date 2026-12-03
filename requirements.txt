@@ -1,0 +1,39 @@
+# EquityLens — Python dependencies
+# Install with: pip install -r requirements.txt
+#
+# NOTE on IBM Granite:
+#   ibm-watsonx-ai SDK requires Python >=3.11,<3.15.
+#   This project uses Python 3.15.x, so we call the watsonx.ai REST API
+#   directly via the 'requests' library (see core/granite.py).
+#   No additional IBM package is needed.
+
+# --- Web dashboard ---
+streamlit>=1.35.0
+
+# --- Data processing ---
+pandas>=2.2.0
+numpy>=1.26.0
+
+# --- Visualisation ---
+plotly>=5.20.0
+
+# --- Financial data acquisition ---
+yfinance>=0.2.40
+
+# --- Environment / secrets management ---
+python-dotenv>=1.0.0
+
+# --- Google Gemini official SDK ---
+google-genai>=1.14.0
+
+# --- HTTP requests ---
+requests>=2.31.0
+
+# --- Quantum computing (Quantum Lab module) ---
+# Both packages support Python 3.15 — no version ceiling issue
+qiskit>=2.6.2
+qiskit-ibm-runtime>=0.52.1
+scipy>=1.18.1
+
+# --- Testing ---
+pytest>=8.0.0

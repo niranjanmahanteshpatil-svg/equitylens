@@ -1,0 +1,27 @@
+# EquityLens — Git ignore rules
+
+# Virtual environment
+.venv/
+venv/
+
+# Secret credentials — NEVER commit this
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Manual test scripts
+tests/test_validation_manual.py
+tests/test_phase8_manual.py
+tests/test_pipeline_e2e.py
+tests/test_granite_live.py
